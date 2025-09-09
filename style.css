@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: url("assets/SITE_JWST-0-1140.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 420px;
+  background: transparent;
+  border: 4px solid rgb(146, 140, 140);
+  backdrop-filter: blur(20px);
+  border-radius: 15px;
+  padding: 35px 45px;
+  transition: opacity 0.5s ease;
+}
+
+#dashboard {
+  display: none;
+  width: 420px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 4px solid rgb(146, 140, 140);
+  border-radius: 15px;
+  padding: 35px 45px;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
+
+h1 {
+  font-size: 38px;
+  text-align: center;
+  color: #fafafa;
+}
+
+.login-painel {
+  position: relative;
+  width: 100%;
+  height: 45px;
+  margin: 35px 0;
+}
+
+.login {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  border: 4px solid rgb(146, 140, 140);
+  border-radius: 12px;
+  font-size: 18px;
+  color: #fafafa;
+  padding: 25px 45px 25px 25px;
+}
+
+input::placeholder {
+  color: #fff;
+}
+
+.icon {
+  position: absolute;
+  right: 24px;
+  top: 25%;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+.login-painel a {
+  font-size: 18px;
+  color: #fff;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+.login-painel a:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  width: 100%;
+  height: 45px;
+  background-color: #e7d000;
+  border-radius: 10px;
+  border: none;
+  color: #000000;
+  font-weight: 550;
+  margin-top: 20px;
+  cursor: pointer;
+  outline: none;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #ffef5d;
+}
+
+.sign-up {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.sign-up p {
+  font-size: 18px;
+  color: #000000;
+  font-weight: 400;
+}
+
+.sign-up a {
+  font-size: 18px;
+  color: #000000;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sign-up a:hover {
+  text-decoration: underline;
+}
+
+#dashboard {
+  display: none;
+  width: 420px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 4px solid rgb(146, 140, 140);
+  border-radius: 15px;
+  padding: 35px 45px;
+  text-align: center;
+  transition: opacity 0.5s ease;
+}
+
+#dashboard h1,
+#dashboard p {
+  color: #fafafa;
+}
+
+#logout-btn {
+  width: 100%;
+  height: 45px;
+  border-radius: 10px;
+  border: none;
+  background-color: #e7d000;
+  cursor: pointer;
+  font-weight: 550;
+  transition: background-color 0.3s ease;
+}
+
+#logout-btn:hover {
+  background-color: #ffef5d;
+}
+

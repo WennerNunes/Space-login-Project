@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <title>Smart Login & Register Panel</title>
+</head>
+<body>
+
+
+<main id="login" class="container">
+    <form>
+       <h1>Login to your Account</h1>
+        
+       <section class="login-painel">  
+        <input class="login" type="email" placeholder="Email" required> 
+        <img class="icon" width="20" height="20" src="https://img.icons8.com/ios/50/new-post--v1.png" alt="email-icon"/>
+       </section> 
+       
+       <section class="login-painel">
+        <input id="login-password" class="login" type="password" placeholder="Password" required>
+        <img id="toggleLoginPassword" class="icon" width="20" height="20" src="https://img.icons8.com/ios/50/visible--v1.png" alt="show-password"/>
+        <a href="#">Forgot my password</a>
+       </section>
+
+       <button type="submit" class="login-button">Enter</button>
+
+       <section class="sign-up">
+           <p>Don't have an account? <a href="#" id="go-to-signup">Register</a></p>
+       </section>
+    </form>
+</main>
+
+
+<main id="signup" class="container" style="display:none;">
+    <form>
+        <h1>Register your Account</h1>
+
+        <section class="login-painel">
+            <input class="login" type="text" placeholder="Full Name" required>
+            <img class="icon" width="20" height="20" src="https://img.icons8.com/ios/50/add-user-male.png" alt="add-user"/>
+        </section>
+
+        <section class="login-painel">
+            <input class="login" type="email" placeholder="Email" required> 
+            <img class="icon" width="20" height="20" src="https://img.icons8.com/ios/50/new-post--v1.png" alt="email-icon"/>
+        </section>
+
+        <section class="login-painel">
+            <input id="signup-password" class="login" type="password" placeholder="Password" required>
+            <img id="toggleSignupPassword" class="icon" width="20" height="20" src="https://img.icons8.com/ios/50/visible--v1.png" alt="show-password"/>
+        </section>
+
+        <button type="submit" class="login-button">Register Account</button>
+
+        <section class="sign-up">
+            <p>Already have an account? <a href="#" id="back-to-login">Sign in</a></p>
+        </section>
+    </form>
+</main>
+
+<section id="dashboard">
+  <h1>Welcome to your Dashboard!</h1>
+  <p>You are logged in.</p>
+  <button id="logout-btn">Logout</button>
+</section>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
